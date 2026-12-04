@@ -54,8 +54,6 @@ Three non-obvious decisions:
   *Rules of ML* calls this "Rule #1: Don't be afraid to launch a
   product without machine learning" for exactly this reason.
 
-<!-- needs-research: Confirm the learning lesson's canonical scenario (fraud, churn, forecasting, etc.) matches the worked example here; swap the example if the lesson uses a different domain. -->
-
 ## 2. Worked answer or implementation
 
 ### Part A — the seven-question rubric

@@ -49,8 +49,6 @@ Three non-obvious decisions:
   reference solution uses `np.linalg.eigvalsh` to compute $L$ and sets
   a safe default $\eta = 1/L$.
 
-<!-- needs-research: Confirm the lesson's exact loss list; some versions include MAE and hinge loss. If MAE/hinge are required, extend `losses.py` accordingly. -->
-
 ## 2. Worked answer or implementation
 
 ### Part A — losses and gradients

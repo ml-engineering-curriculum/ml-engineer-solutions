@@ -44,8 +44,6 @@ Three non-obvious decisions:
   10^{-4}$ — so comparisons against an analytical answer have to allow
   that tolerance or the test is flaky.
 
-<!-- needs-research: Confirm against learning lesson that the worked example is a positive medical screening test; some curricula use a spam-filter framing instead. -->
-
 ## 2. Worked answer or implementation
 
 ### Part A — definitions and Bayes derivation

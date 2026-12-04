@@ -44,8 +44,6 @@ Three non-obvious decisions:
   [`numpy.allclose`](https://numpy.org/doc/stable/reference/generated/numpy.allclose.html)'s
   default behaviour.
 
-<!-- needs-research: Confirm against learning lesson that the target loss is ordinary least squares and the target primitives list matches. -->
-
 ## 2. Worked answer or implementation
 
 ### Part A — `linear_algebra.py`
