@@ -2,20 +2,20 @@
 
 ML Engineering Curriculum · Level 20 · [learning](https://github.com/ml-engineering-curriculum/ml-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/ml-engineer-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
-**Overall: 95%**
+**Overall: 100%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 10/10 modules complete |
-| Solutions | `█████████░` 90% | 36/40 exercises solved |
+| Solutions | `██████████` 100% | 40/40 exercises solved |
 
 ## Modules
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
-| `mod-101-ml-foundations` | ✅ Complete | 20,564 | 8 | 4 | — | 0/4 |
+| `mod-101-ml-foundations` | ✅ Complete | 20,564 | 8 | 4 | — | 4/4 |
 | `mod-102-python-ml-toolchain` | ✅ Complete | 22,883 | 8 | 4 | — | 4/4 |
 | `mod-103-data-engineering-for-ml` | ✅ Complete | 37,368 | 10 | 4 | — | 4/4 |
 | `mod-104-classical-ml-modeling` | ✅ Complete | 39,864 | 10 | 4 | — | 4/4 |
@@ -23,7 +23,7 @@ _Generated 2026-11-29 by `aicg org completeness`._
 | `mod-106-experiment-tracking-reproducibility` | ✅ Complete | 39,307 | 9 | 4 | — | 4/4 |
 | `mod-107-model-evaluation-validation` | ✅ Complete | 45,320 | 11 | 4 | — | 4/4 |
 | `mod-108-model-deployment-serving` | ✅ Complete | 46,941 | 11 | 4 | — | 4/4 |
-| `mod-109-ml-monitoring-drift` | ✅ Complete | 43,970 | 7 | 4 | — | 4/4 |
+| `mod-109-ml-monitoring-drift` | ✅ Complete | 43,774 | 7 | 4 | — | 4/4 |
 | `mod-110-ml-systems-design` | ✅ Complete | 50,028 | 7 | 4 | — | 4/4 |
 
 ## How this is calculated
