@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 20 · [learning](https://github.com/ml-engineering-curriculum/ml-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/ml-engineer-solutions)
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-13 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -24,7 +24,7 @@ _Generated 2026-12-06 by `aicg org completeness`._
 | `mod-107-model-evaluation-validation` | ✅ Complete | 45,320 | 11 | 4 | — | 4/4 |
 | `mod-108-model-deployment-serving` | ✅ Complete | 46,941 | 11 | 4 | — | 4/4 |
 | `mod-109-ml-monitoring-drift` | ✅ Complete | 43,774 | 7 | 4 | — | 4/4 |
-| `mod-110-ml-systems-design` | ✅ Complete | 50,028 | 7 | 4 | — | 4/4 |
+| `mod-110-ml-systems-design` | ✅ Complete | 49,708 | 7 | 4 | — | 4/4 |
 
 ## How this is calculated
 
