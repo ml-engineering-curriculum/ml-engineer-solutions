@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 20 · [learning](https://github.com/ml-engineering-curriculum/ml-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/ml-engineer-solutions)
 
-_Generated 2026-12-13 by `aicg org completeness`._
+_Generated 2026-12-20 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -17,7 +17,7 @@ _Generated 2026-12-13 by `aicg org completeness`._
 |---|---|---|---|---|---|---|
 | `mod-101-ml-foundations` | ✅ Complete | 20,564 | 8 | 4 | — | 4/4 |
 | `mod-102-python-ml-toolchain` | ✅ Complete | 22,883 | 8 | 4 | — | 4/4 |
-| `mod-103-data-engineering-for-ml` | ✅ Complete | 37,368 | 10 | 4 | — | 4/4 |
+| `mod-103-data-engineering-for-ml` | ✅ Complete | 37,253 | 10 | 4 | — | 4/4 |
 | `mod-104-classical-ml-modeling` | ✅ Complete | 39,864 | 10 | 4 | — | 4/4 |
 | `mod-105-deep-learning-fundamentals` | ✅ Complete | 43,516 | 10 | 4 | — | 4/4 |
 | `mod-106-experiment-tracking-reproducibility` | ✅ Complete | 39,307 | 9 | 4 | — | 4/4 |
